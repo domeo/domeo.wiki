@@ -115,9 +115,9 @@ In the configuration file it is important to add the general info of the instanc
 
 When Tomcat starts up you should be able to experience a logging similar to the following:
 
-    11 Mar 2013 15:38:56,567 conf.BootStrap ========================================================= 
+    11 Mar 2013 15:38:56,567 conf.BootStrap ==========================================
     11 Mar 2013 15:38:56,568 conf.BootStrap DOMEO ANNOTATION WEB TOOLKIT (v.2.0 Alpha, b.007) 
-    11 Mar 2013 15:38:56,568 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,568 conf.BootStrap -------------------------------------------------------------------------------------- 
     11 Mar 2013 15:38:56,568 conf.BootStrap Designed and developed by Paolo Ciccarese 
     11 Mar 2013 15:38:56,568 conf.BootStrap for MIND Informatics Labs directed by Tim Clark 
     11 Mar 2013 15:38:56,568 conf.BootStrap A product of Massachusetts General Hospital, Boston, MA, USA (c) 2012 
