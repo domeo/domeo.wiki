@@ -121,33 +121,33 @@ When Tomcat starts up you should be able to experience a logging similar to the 
     11 Mar 2013 15:38:56,568 conf.BootStrap Designed and developed by Paolo Ciccarese 
     11 Mar 2013 15:38:56,568 conf.BootStrap for MIND Informatics Labs directed by Tim Clark 
     11 Mar 2013 15:38:56,568 conf.BootStrap A product of Massachusetts General Hospital, Boston, MA, USA (c) 2012 
-    11 Mar 2013 15:38:56,568 conf.BootStrap ========================================================= 
+    11 Mar 2013 15:38:56,568 conf.BootStrap ==========================================
     11 Mar 2013 15:38:56,569 conf.BootStrap Bootstrapping.... 
-    11 Mar 2013 15:38:56,569 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,569 conf.BootStrap --------------------------------------------------------------------------------------
     11 Mar 2013 15:38:56,569 conf.BootStrap ** Configuration externalization: 
     11 Mar 2013 15:38:56,569 conf.BootStrap [classpath:Domeo-config.properties, file:./Domeo-config.properties] 
-    11 Mar 2013 15:38:56,569 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,569 conf.BootStrap -------------------------------------------------------------------------------------- 
     11 Mar 2013 15:38:56,569 conf.BootStrap ** MongoDB Configuration 
     11 Mar 2013 15:38:56,570 conf.BootStrap url : [:] 
     11 Mar 2013 15:38:56,570 conf.BootStrap database : [:] 
     11 Mar 2013 15:38:56,570 conf.BootStrap collection : [:] 
-    11 Mar 2013 15:38:56,569 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,569 conf.BootStrap --------------------------------------------------------------------------------------
     11 Mar 2013 15:38:56,570 conf.BootStrap ** Elastic Search Configuration 
     11 Mar 2013 15:38:56,570 conf.BootStrap ip : 75.101.xxx.xxx 
     11 Mar 2013 15:38:56,570 conf.BootStrap port : 9200 
     11 Mar 2013 15:38:56,570 conf.BootStrap database : domeo 
     11 Mar 2013 15:38:56,571 conf.BootStrap collection : annotation 
-    11 Mar 2013 15:38:56,569 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,569 conf.BootStrap --------------------------------------------------------------------------------------
     11 Mar 2013 15:38:56,581 conf.BootStrap ** MySQL Configuration 
     11 Mar 2013 15:38:56,581 conf.BootStrap url : jdbc:mysql://localhost/DomeoAlphaDev?useUnicode=true&characterEncoding=UTF-8
     11 Mar 2013 15:38:56,581 conf.BootStrap username : root 
     11 Mar 2013 15:38:56,581 conf.BootStrap password : 
-    11 Mar 2013 15:38:56,569 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,569 conf.BootStrap --------------------------------------------------------------------------------------
     11 Mar 2013 15:38:56,582 conf.BootStrap ** Proxy Configuration 
     11 Mar 2013 15:38:56,582 conf.BootStrap proxy ip : [:] 
     11 Mar 2013 15:38:56,582 conf.BootStrap proxy port : [:] 
-    11 Mar 2013 15:38:56,569 conf.BootStrap ---------------------------------------------------------------------------------------------------- 
+    11 Mar 2013 15:38:56,569 conf.BootStrap -------------------------------------------------------------------------------------- 
     ... 
     11 Mar 2013 15:38:56,885 conf.BootStrap Bootstrapping complete! 
-    11 Mar 2013 15:38:56,885 conf.BootStrap ========================================================= 
+    11 Mar 2013 15:38:56,885 conf.BootStrap ==========================================
     | Server running. Browse to http://localhost:8080/Domeo
