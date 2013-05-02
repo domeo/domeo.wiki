@@ -49,7 +49,8 @@ This should generate a directory named ‘domeo’ with all the source files. Th
     cd domeo
     git clone https://github.com/domeo/DomeoClient.git
 
-This will create the directory 'DomeoClient' with the 'annotator GWT client'.
+This will create the directory 'DomeoClient' with the 'annotator GWT client'.<br/>
+[More info on cloning Domeo code here] (wiki/Cloning-Domeo)
 
 ## Step 5 - Running the scripts
 ## Step 6 - Generating the war file
