@@ -13,7 +13,7 @@ First steps:
 ### Importing the code in STS
 Now you should be ready to import the Domeo code. To avoid copying code around with the result of jeopardizing the git data, I normally: 
  1. create a new directory (ex: mydomeo) 
- 2. [Clone the Domeo code](wiki/Cloning-Domeo) in it
+ 2. [Clone the Domeo code](Cloning-Domeo) in it
  3. Run the SETUP.txt scripts that are included in each project
  3. Open that directory (ex:mydomeo) in STS as new workspace
  4. Import DomeoClient by _Import > Existing projects into workspace_ 
