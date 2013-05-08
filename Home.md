@@ -7,6 +7,6 @@ Welcome to the domeo wiki!
 
 ### Development
 
-* [Cloning the codebase](wiki/Cloning-the-codebase)
 * [Storage set up](wiki/Storage-set-up)
+* [Cloning the codebase](wiki/Cloning-the-codebase)
 * [Development environment](wiki/Development-environment)
