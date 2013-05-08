@@ -1,0 +1,1 @@
+Unless you are planning to annotate the content you publish through the same server, it is necessary to set up a Proxy so that the [Same origin policy](http://en.wikipedia.org/wiki/Same_origin_policy) is not violated.
