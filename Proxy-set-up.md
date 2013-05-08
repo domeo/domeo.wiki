@@ -1,1 +1,3 @@
 Unless you are planning to annotate the content you publish through the same server, it is necessary to set up a Proxy so that the [Same origin policy](http://en.wikipedia.org/wiki/Same_origin_policy) is not violated.
+
+**Note**: the Proxy is necessary for Domeo to fully function. However, the Proxy does not play any role when you are running the DomeoClient in hosted mode, or when you are testing other features of the Domeo platform that are not related to annotation.
