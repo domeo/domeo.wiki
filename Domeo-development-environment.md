@@ -14,6 +14,12 @@ Now you should be ready to import the Domeo code. To avoid copying code around w
  3. Run the SETUP.txt scripts that are included in each project
  3. Open that directory (ex:mydomeo) in STS as new workspace
  4. Import DomeoClient by _Import > Existing projects into workspace_ 
+ 5. Import all the other projects by _Import > Existing projects into workspace_ [2]
+
+[1] After the STS development tool is installed, it is necessary to include at least two extensions: Grails support and Google GWT support. These can be searched and installed from the STS _Help > Dashboard > Extensions_<br/>
+[2] If you are using a version of STS that is newer than the one that has been used to generate the code, you will be asked to upgrade the STS project info. That should not cause any harm. Please, let us now if it does.
+
+
 
 
 
