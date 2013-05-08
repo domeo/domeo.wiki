@@ -64,7 +64,8 @@ This will generate the war file in the directory Domeo/target
 ## Step 7 - Deploying the war file
 
 Deploy the war file in the webapp directory of Tomcat
-Step 8 - Database configuration
+
+## Step 8 - Database configuration
 
 Before starting the server, it is necessary to define the data source parameters. These have been externalized in the file **Domeo-config.properties** (case sensitive), which content will look similar to this:
 
