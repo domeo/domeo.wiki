@@ -45,7 +45,9 @@ In order to build the project, it is necessary to download (clone) the code base
 
 ## Step 5 - Running the scripts
 
-Some projects in the hierarchy contain a SETUP.TXT file. The scripts in those file has to be run in order to create the necessary directories and soft links. Particularly critical are the script in DomeoClientWrapper and Domeo projects.
+Some projects in the hierarchy contain a SETUP.TXT file. The scripts in those file has to be run in order to create the necessary directories and soft links. Particularly critical are the script in DomeoClientWrapper and Domeo projects. 
+
+Note: _I know this is not very high tech, I will provide soon one single script for doing everything in one step._
 
 ## Step 6 - Generating the war file
 
