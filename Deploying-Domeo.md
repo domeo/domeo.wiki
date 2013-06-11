@@ -41,16 +41,7 @@ Also in the file .bashrc file in the user’s home it is necessary to update the
 ## Step 4 - Clone the complete Domeo Repository
 
 In order to build the project, it is necessary to download (clone) the code base through Git
-
-    git clone https://github.com/domeo/domeo.git 
-
-This should generate a directory named ‘domeo’ with all the source files. Then:
-
-    cd domeo
-    git clone https://github.com/domeo/DomeoClient.git
-
-This will create the directory 'DomeoClient' with the 'annotator GWT client'.<br/>
-[More info on cloning Domeo code here] (wiki/Cloning-Domeo)
+[More info on cloning Domeo code here] (wiki/Cloning-the-codebase)
 
 ## Step 5 - Running the scripts
 ## Step 6 - Generating the war file
