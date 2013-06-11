@@ -41,7 +41,7 @@ Also in the file .bashrc file in the user’s home it is necessary to update the
 ## Step 4 - Clone the complete Domeo Repository
 
 In order to build the project, it is necessary to download (clone) the code base through Git<br/> 
-[See how to clone the Domeo code here] (wiki/Cloning-the-codebase)
+[See how to clone the Domeo code here] (Cloning-the-codebase)
 
 ## Step 5 - Running the scripts
 ## Step 6 - Generating the war file
