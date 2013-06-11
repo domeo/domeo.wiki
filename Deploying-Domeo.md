@@ -44,6 +44,9 @@ In order to build the project, it is necessary to download (clone) the code base
 [See how to clone the Domeo code here] (Cloning-the-codebase)
 
 ## Step 5 - Running the scripts
+
+Some projects in the hierarchy contain a SETUP.TXT file. The scripts in those file has to be run in order to create the necessary directories and soft links. Particularly critical are the script in DomeoClientWrapper and Domeo projects.
+
 ## Step 6 - Generating the war file
 
 In order to generate the war file properly you need to position in the root of the Domeo (domeo/Domeo) Grails project and to run the following grails instruction:
