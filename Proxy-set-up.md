@@ -40,7 +40,7 @@ Adding the following:
     #The REGEX extracts the scheme, server address,port, and the directory path from the REFERER url
     #Some notes for future reference (the variables with $ in the rewrite rule are regex groups from the first RewriteRule expression)
     #The variables with the % in the RewriteRule are from the regex groups in the RewriteCond expression
-RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?)($|\/(\
+    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?)($|\/(\
 (([^\\/]+\/)*))([^\/]*)*)$
     RewriteRule ^/proxy/(.*)$ %1/%6$1 [L]
 
