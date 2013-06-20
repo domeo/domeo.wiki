@@ -12,7 +12,7 @@ We normally use the Apache HTTP server as proxy. In order to set up the server p
 
 Depending on the version of Apache HTTP server you are using, the following instructions might change.
 
-You need to edit the file
+Edit the file
     /etc/apache2/httpd.conf
 
 Adding the following:
@@ -29,24 +29,28 @@ Adding the following:
     #Load function to unescape strings and name it unencode
     RewriteMap unencode int:unescape
 
-    #If the url pattern start with /proxy/htt etc, take whatever is after /proxy, url encode it and go there. The P flag is the Proxy flag
+    #If the url pattern start with /proxy/htt etc, take whatever is after /proxy, url encode it and go there.
+    #The P flag is the Proxy flag
     #Note that this scheme assumes that the target URL is URL encode twice.
     #For some peculiar reason, the proxy will work with the url-encoded url. Don't know the reason but here it is.
     RewriteRule ^/proxy/(htt.*)$ ${unencode:$1} [P]
 
-    #In the case where an document uses a relative path to a resource like a CSS style sheet or Javascript and the path DOES NOT start with a slash (/),
-    #rewrite the requested url based the http-referrer header in the request (which should be the original document url) and append the relative URL resource path
+    #In the case where an document uses a relative path to a resource like a CSS style sheet or 
+    #Javascript and the path DOES NOT start with a slash (/),
+    #rewrite the requested url based the http-referrer header in the request (which should be the 
+    #original document url) and append the relative URL resource path
     #The browser, will be redirected to the new URL
     #The REGEX extracts the scheme, server address,port, and the directory path from the REFERER url
-    #Some notes for future reference (the variables with $ in the rewrite rule are regex groups from the first RewriteRule expression)
+    #Some notes for future reference (the variables with $ in the rewrite rule are regex groups from 
+    #the first RewriteRule expression)
     #The variables with the % in the RewriteRule are from the regex groups in the RewriteCond expression
-    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?)($|\/(\
-(([^\\/]+\/)*))([^\/]*)*)$
+    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?)($|\/(\(([^\\/]+\/)*))([^\/]*)*)$
     RewriteRule ^/proxy/(.*)$ %1/%6$1 [L]
 
     #In the case where html document refers to a resource using a relative path with a leading slash (/)
     #First check that the referrer header matches one of our proxy URLs (otherwise leave it alone)
-    #Then from the referrer url, take the portion of the proxied URL that contains the protocol,server, and port number.
+    #Then from the referrer url, take the portion of the proxied URL that contains the protocol,server, 
+    #and port number.
     #and append the resource relative path
     #Parse out the URL minus any parameters
     RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?).*?$
