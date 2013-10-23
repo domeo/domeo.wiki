@@ -19,7 +19,7 @@ Finding the file
      
     ps -ef | grep apache
     Will give something like
-    0 59502     1   0   0:02.52 ??         0:03.34 /usr/local/apache2/bin/httpd -k start
+     0 59502     1   0   0:02.52 ??         0:03.34 /usr/local/apache2/bin/httpd -k start
     70 59503 59502   0   0:00.00 ??         0:00.00 /usr/local/apache2/bin/httpd -k start
     70 59506 59502   0   0:00.04 ??         0:00.10 /usr/local/apache2/bin/httpd -k start
     ...
