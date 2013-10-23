@@ -16,7 +16,7 @@
 ## Step 1 - Libraries
 
 After making sure Java 6 is installed, these are the libraries and tools needed:
-### A) Grails version 2.0.3
+### A) Grails version 2.2.1
 
 Here is the archive of some of the latest Grails distributions: http://grails.org/download/archive/Grails
 ### B) Google Web Toolkit (GWT) version 2.4.0
@@ -31,7 +31,7 @@ After all the necessary libraries have been downloaded, it is necessary to bind 
 
 In the file ./MacOSX/environment.plist bind
 
-    "GRAILS_HOME" = "/grails-2.0.3";
+    "GRAILS_HOME" = "/grails-2.2.1";
     "GWT_HOME" = "/gwt-2.4.0";
 
 Also in the file .bashrc file in the user’s home it is necessary to update the PATH by including the Grails /bin directory. Remember, it is necessary to logout and login again for all the variables changes to be loaded.
