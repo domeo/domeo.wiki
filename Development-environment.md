@@ -1,7 +1,7 @@
 ### Libraries
 
 First steps:
- 1. **Download Grails 2.0.3** (it is an older version of Grails and it can probably be updated, however, newer versions have not been tested)
+ 1. **Download Grails 2.2.1** (it is an older version of Grails and it can probably be updated, however, newer versions have not been tested)
  2. **Download GWT 2.4.0** (it is an older version, newer versions have been tried and there are a few compatibility issues to solve)
  3. Set up **GRAILS_HOME** and **GWT_HOME**, I would also put **GRAILS_HOME/bin in your PATH**
 
