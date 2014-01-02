@@ -8,7 +8,7 @@ First steps:
 ### STS IDE
 
  4. **Download STS SpringSource** development toolkit (the latest version that have been tested is 2.3.0) and make sure to include the Grails and GWT extensions [1] 
- 5. Once STS is installed with the extensions, it will be sat up with the newest versions of both Grails and GWT. Through the STS Preferences, it is necessary to make sure Grails 2.0.3 and GWT 2.4.0 are used instead.
+ 5. Once STS is installed with the extensions, it will be sat up with the newest versions of both Grails and GWT. Through the STS Preferences, it is necessary to make sure Grails 2.2.1 and GWT 2.4.0 are used instead.
 
 ### Importing the code in STS
 Now you should be ready to import the Domeo code. To avoid copying code around with the result of jeopardizing the git data, I normally: 
