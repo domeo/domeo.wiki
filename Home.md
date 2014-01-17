@@ -14,3 +14,7 @@ Welcome to the domeo wiki!
 * [Cloning the codebase](wiki/Cloning-the-codebase)
 * [Development environment](wiki/Development-environment)
 * [Startup in development mode](wiki/Startup-in-development-mode)
+
+### New Specs for (client-server) services
+
+ * [Text mining services] (wiki/Text-mining-services)
