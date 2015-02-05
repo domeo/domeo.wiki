@@ -73,6 +73,12 @@ Then you need to enable the following modules (or make sure they are enabled):
     sudo a2enmod proxy_http
     sudo a2enmod rewrite
 
+In some Apache Server versions that might look like:
+
+    LoadModule rewrite_module modules/mod_rewrite.so
+    LoadModule proxy_module modules/mod_proxy.so
+    LoadModule proxy_http_module modules/mod_proxy_http.so
+
 Finally it is necessary to restart the server:  
 
     sudo /etc/init.d/apache2 restart
