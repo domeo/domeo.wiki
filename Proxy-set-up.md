@@ -32,6 +32,7 @@ Adding the following:
  
     #Enable mod_rewrite module
     RewriteEngine on
+    SSLProxyEngine On
  
     RewriteRule ^/(Domeo($|(\/.*)$)) http://IP_SERVER:8080/$1 [P]
     #This entry deals with application web redirects.
@@ -55,7 +56,7 @@ Adding the following:
     #Some notes for future reference (the variables with $ in the rewrite rule are regex groups from 
     #the first RewriteRule expression)
     #The variables with the % in the RewriteRule are from the regex groups in the RewriteCond expression
-    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?)($|\/(\(([^\\/]+\/)*))([^\/]*)*)$
+    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^https?:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?)($|\/(\(([^\\/]+\/)*))([^\/]*)*)$
     RewriteRule ^/proxy/(.*)$ %1/%6$1 [L]
 
     #In the case where html document refers to a resource using a relative path with a leading slash (/)
@@ -64,7 +65,7 @@ Adding the following:
     #and port number.
     #and append the resource relative path
     #Parse out the URL minus any parameters
-    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^http:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?).*?$
+    RewriteCond ${unencode:${unencode:%{HTTP_REFERER}}} ^https?:\/\/.*\/proxy/(http:\/\/(([a-zA-Z0-9-]+\.?)*[a-zA-Z0-9-]+\.?)(:\d+)?).*?$
     RewriteRule ^/(.*) %1/$1 [L]
 
 Then you need to enable the following modules (or make sure they are enabled):
